@@ -1,16 +1,29 @@
-# React + Vite
+# Digital Heroes — Web-to-Print Studio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web-to-print studio application built with **React**, **Vite**, and **Supabase** for product configuration, live pricing, proofing, customer workflows, and production/admin operations.
 
-Currently, two official plugins are available:
+## Live Demo & Repository
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Live Website:** https://digital-heroes-w2p-gamma.vercel.app
+- **GitHub Repository:** https://github.com/IshaDeveloper-Pro/digital-heroes-w2p
 
-## React Compiler
+## Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Product Catalog & Divisions:** Browse print product families and divisions with responsive layouts across desktop and mobile viewports.
+- **Configuration & Live Pricing:** Configure print jobs with dynamic pricing (`orderPricing.js`) and order tracking flows.
+- **Proofing & Workflow Stages:** Support order/proof review and production pipeline progression from quote/order to completion.
+- **Customer & Admin Experiences:** Dedicated flows for customers (orders, proofs, dashboard) and admins (job queue, production status, files, reports).
+- **Supabase Integration:** Authentication and database persistence via `supabaseClient.js`.
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React, Vite, JavaScript, CSS3, HTML5
+- **Backend / Database / Auth:** Supabase
+- **Deployment:** Vercel
+- **Version Control:** Git & GitHub
+
+## Live Demo
+
+Explore the deployed application live on Vercel:
+
+- **Live Demo URL:** https://digital-heroes-w2p-gamma.vercel.app
